@@ -23,7 +23,6 @@ cask "surge@5" do
     "surge",
                    "surge@4",
   ]
-  depends_on macos: ">= :monterey"
 
   app "Surge.app"
 
